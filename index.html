@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر مفروز</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      margin: 0;
+      padding: 16px;
+      min-height: 100vh;
+      color: #f8fafc;
+      background: radial-gradient(circle at top right, #0f766e 0%, #0f172a 55%, #020617 100%);
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    }
+    header {
+      max-width: 640px;
+      margin: 0 auto 18px;
+      padding: 18px 14px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 6px; font-size: 24px; }
+    header p { margin: 0; color: #cbd5e1; font-size: 14px; }
+
+    /* شبكة المربعات مرتبة من اليمين لليسار */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .card {
+      padding: 10px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.2s ease;
+    }
+    .card:active { transform: scale(0.97); }
+    .product-img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .price {
+      font-size: 18px;
+      font-weight: 800;
+      color: #5eead4;
+      margin: 2px 0 0;
+    }
+    .btn {
+      display: block;
+      text-decoration: none;
+      background: linear-gradient(135deg, #14b8a6, #2dd4bf);
+      color: #042f2e;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 9px 6px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header class="glass">
+    <h1>متجر مفروز</h1>
+    <p>الطلب عند الواتس: 0555414528</p>
+  </header>
+
+  <main class="grid">
+    <!-- المنتج 1 (يمين) -->
+    <div class="card glass">
+      <img class="product-img" src="p1.jpg" alt="منتج 1">
+      <div class="price">50 ريال</div>
+      <a class="btn" href="https://wa.me/966555414528?text=أبي%20أطلب%20المنتج%20الأول">اطلب واتس</a>
+    </div>
+
+    <!-- المنتج 2 (يسار) -->
+    <div class="card glass">
+      <img class="product-img" src="p2.jpg" alt="منتج 2">
+      <div class="price">85 ريال</div>
+      <a class="btn" href="https://wa.me/966555414528?text=أبي%20أطلب%20المنتج%20الثاني">اطلب واتس</a>
+    </div>
+  </main>
+</body>
+
+</html>
